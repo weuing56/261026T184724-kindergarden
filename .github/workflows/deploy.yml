@@ -51,6 +51,8 @@ jobs:
           for f in content/google*.html; do
             cp "$f" "public/$(basename "$f")"
           done
+      - name: Let addresses with an ending slash work
+        run: node .github/slash-redirects.mjs public claude-me
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
