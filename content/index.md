@@ -8,6 +8,7 @@ title: Kindergarden
 
 ## 筆記
 
+- 2026-12-31 — [[261231T142659-claude-me|對我嚟講，Claude 其實冇咁狠]]
 - 2026-11-01 — [[261101T043027-L站V站-又話今日claude特別封殺|L站V站：又話今日 claude 特別封殺]]（V2EX 討論摘要）
 - 2026-10-31 — [[intro|Kindergarden begin (test)]]
 
