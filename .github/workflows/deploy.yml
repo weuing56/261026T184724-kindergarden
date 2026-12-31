@@ -53,6 +53,8 @@ jobs:
           done
       - name: Let addresses with an ending slash work
         run: node .github/slash-redirects.mjs public
+      - name: Publish the sitemap under two more names
+        run: node .github/extra-sitemaps.mjs public
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
