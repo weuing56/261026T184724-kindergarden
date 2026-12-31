@@ -52,7 +52,7 @@ jobs:
             cp "$f" "public/$(basename "$f")"
           done
       - name: Let addresses with an ending slash work
-        run: node .github/slash-redirects.mjs public claude-me
+        run: node .github/slash-redirects.mjs public
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
