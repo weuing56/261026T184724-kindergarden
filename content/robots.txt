@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://weuing56.github.io/261026T184724-kindergarden/sitemap.xml
-Sitemap: https://weuing56.github.io/261026T184724-kindergarden/sitemap.txt
-Sitemap: https://weuing56.github.io/261026T184724-kindergarden/pages-list.xml
+Sitemap: https://kg.nonsense.men/sitemap.xml
+Sitemap: https://kg.nonsense.men/sitemap.txt
+Sitemap: https://kg.nonsense.men/pages-list.xml

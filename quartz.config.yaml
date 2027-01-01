@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: null
   locale: zh-TW
-  baseUrl: weuing56.github.io/261026T184724-kindergarden
+  baseUrl: kg.nonsense.men
   ignorePatterns:
     - private
     - templates
